@@ -8,7 +8,7 @@
 │  ██║  ██║██║ ╚═╝ ██║██║██║ ╚████║███████╗                           │
 │  ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚══════╝                           │
 │                                                                     │
-│  SYSTEM STATUS : ONLINE ◉                                           │
+│  SYSTEM STATUS : ONLINE                                             │
 │  LOCATION      : Morocco, Earth                                     │
 │  ROLE          : Computer Science Engineering Student               │
 │  FOCUS         : Artificial Intelligence & ServiceNow               │
